@@ -1,0 +1,29 @@
+*.pyc
+__pycache__/
+.pytest_cache/
+.coverage
+.env
+.env.local
+.env.*.local
+
+# Docker
+docker-compose.override.yml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+
+# Project Reports
+项目报告.md
+postgres-data/
+redis-data/
